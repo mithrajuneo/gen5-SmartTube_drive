@@ -17,3 +17,7 @@ This project is a fork of KramerTech/gen5-SmartTube-app, an app for using YouTub
 
 [책임]
 모든 책임은 이 앱을 설치한 본인에게 있습니다.
+
+SmartTube 32.80 APK를 Gen5W 헤드유닛용으로 일부 패치한 비공식 버전입니다.
+원작자: yuliskov (https://github.com/yuliskov/SmartTube)
+NEMESIS 파일은 포함하지 않으며, 원작자 및 NEMESIS와 무관합니다.
