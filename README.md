@@ -2,8 +2,8 @@
 
 [KramerTech/gen5-SmartTube](https://github.com/KramerTech/gen5-SmartTube)를 fork한 프로젝트입니다.
 
-> ⚠️ **주차(P) 상태에서만 동작합니다.** P단을 벗어나면 앱이 종료됩니다.
-> This fork works only while parked. It closes when the car leaves P.
+> ⚠️ **주행(D) 상태에서도 동작합니다.** 
+> This fork works even while driving.
 
 **[책임]** 모든 책임은 이 앱을 설치한 본인에게 있습니다.
 
