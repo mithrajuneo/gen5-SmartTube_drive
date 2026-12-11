@@ -7,7 +7,7 @@ gen5-SmartTube (Fork)
 KramerTech/gen5-SmartTube을 fork한 프로젝트입니다. 현대·기아·제네시스의 Gen5W 헤드유닛에서 SmartTube를 사용하는 앱입니다.
 [https://github.com/KramerTech/gen5-SmartTube/]
 
-⚠️ 이 fork는 운전 상황에서만 동작합니다. 모든 차량과 환경에서의 동작을 보장하지 않습니다.
+⚠️ 이 fork는 운전 상황에서도 동작합니다. 모든 차량과 환경에서의 동작을 보장하지 않습니다.
 
 English
 
